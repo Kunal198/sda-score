@@ -1,0 +1,6 @@
+numpy>=1.20
+scipy>=1.6
+# for the demo notebook
+matplotlib>=3.6
+pandas
+jupyter

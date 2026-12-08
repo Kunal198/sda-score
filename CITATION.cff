@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use the SDA score, please cite the paper below."
+title: "sda-score: Spatial Distribution Agreement (SDA) score"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/<your-username>/sda-score"
+authors:
+  - family-names: Ghosh
+    given-names: Kunal
+    affiliation: University of Leeds
+    email: k.ghosh@leeds.ac.uk
+  - family-names: Regayre
+    given-names: Leighton A.
+    affiliation: University of Leeds
+  - family-names: Prévost
+    given-names: Léa
+    affiliation: University of Leeds
+  - family-names: Owen
+    given-names: Jonathan
+    affiliation: University of Sheffield
+  - family-names: Johnson
+    given-names: Jill S.
+    affiliation: University of Sheffield
+  - family-names: Carslaw
+    given-names: Kenneth S.
+    affiliation: University of Leeds
+keywords:
+  - model evaluation
+  - skill score
+  - spatial pattern
+  - perturbed parameter ensemble
+preferred-citation:
+  type: article
+  title: "Technical note: Spatial Distribution Agreement (SDA) score for evaluating both the distribution and location of environmental model values"
+  journal: "Atmospheric Chemistry and Physics"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Ghosh
+      given-names: Kunal
+    - family-names: Regayre
+      given-names: Leighton A.
+    - family-names: Prévost
+      given-names: Léa
+    - family-names: Owen
+      given-names: Jonathan
+    - family-names: Johnson
+      given-names: Jill S.
+    - family-names: Carslaw
+      given-names: Kenneth S.

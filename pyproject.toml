@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sda-score"
+version = "0.1.0"
+description = "Spatial Distribution Agreement (SDA) score: compare model values with observations by value distribution, spatial pattern and error at matched locations"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Kunal Ghosh", email = "k.ghosh@leeds.ac.uk"},
+    {name = "Leighton A. Regayre"},
+    {name = "Léa Prévost"},
+    {name = "Jonathan Owen"},
+    {name = "Jill S. Johnson"},
+    {name = "Kenneth S. Carslaw"},
+]
+keywords = ["model evaluation", "skill score", "spatial pattern", "Wasserstein distance",
+            "energy distance", "perturbed parameter ensemble", "aerosol optical depth"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = ["numpy>=1.20", "scipy>=1.6"]
+
+[project.optional-dependencies]
+demo = ["matplotlib>=3.6", "pandas", "jupyter"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/<your-username>/sda-score"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
