@@ -1,4 +1,5 @@
 # SDA score: Spatial Distribution Agreement
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24980493.svg)](https://doi.org/10.5281/zenodo.24980493)
 
 The **SDA score** evaluates model values against observations made at a set of locations, such as
 ground-based measurement networks, satellite retrievals or ship tracks. It rewards three properties at once:
