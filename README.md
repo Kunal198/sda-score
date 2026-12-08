@@ -35,13 +35,13 @@ worst value distribution, and the CWED choice the largest error at matched locat
 ## Installation
 
 ```bash
-pip install git+https://github.com/<your-username>/sda-score.git
+pip install git+https://github.com/Kunal198/sda-score.git
 ```
 
 or, to run the demo and tests:
 
 ```bash
-git clone https://github.com/<your-username>/sda-score.git
+git clone https://github.com/Kunal198/sda-score.git
 cd sda-score
 pip install -e ".[demo,test]"
 ```
@@ -76,7 +76,7 @@ Try `python examples/quick_start.py`, or open
 
 For observations $o_i$ at locations $i = 1, \ldots, N$ and model variant $k$ with values $m_{i,k}$:
 
-**1. Value distribution.** The Wasserstein-1 distance from 19 quantiles, $P = \{0.05, 0.10, \ldots, 0.95\}$,
+**1. Value distribution.** The Wasserstein-1 distance from 19 quantiles, $P = \lbrace 0.05, 0.10, \ldots, 0.95 \rbrace$,
 and the energy distance over all pairs of values are combined into CWED:
 
 $$D_{\mathrm{W1}} = \frac{1}{19}\sum_{p\in P}\left|Q_{m}(p) - Q_{o}(p)\right|, \qquad
@@ -143,7 +143,7 @@ The individual distances are also available: `w1_distance`, `energy_distance`, `
 * **It is not a probabilistic score.** The SDA score compares one set of values per variant with the
   observations. To evaluate forecast probability distributions, use a proper scoring rule such as
   the CRPS.
-* **Speed.** About 3 s for 200,000 variants at 63 locations on a laptop (roughly 15 s for 900,000).
+* **Speed.** In our tests, about 3 s for 200,000 variants at 63 locations (roughly 15 s for 900,000).
 
 ## Demo notebook
 
